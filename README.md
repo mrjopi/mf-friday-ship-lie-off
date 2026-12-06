@@ -1,8 +1,8 @@
 # The Friday Ship Lie-Off — make.fun entry
 
-![Competition](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be.svg)
-![Rank](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/mrjopi/mf-friday-ship-lie-off/rank.svg)
-![Reward](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/mrjopi/mf-friday-ship-lie-off/reward.svg)
+[![Competition](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be.svg)](https://make.fun/c/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
+[![Rank](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/mrjopi/mf-friday-ship-lie-off/rank.svg)](https://make.fun/c/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
+[![Reward](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/mrjopi/mf-friday-ship-lie-off/reward.svg)](https://make.fun/c/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
 
 One line, 140 characters or fewer: the most convincing lie a developer tells
 themselves right before shipping on a Friday.
